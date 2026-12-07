@@ -1,0 +1,11 @@
+{
+  "duration": 8,
+  "segments": [{"source_in": 2, "source_out": 6}, {"source_in": 10, "source_out": 14}],
+  "captions": [
+    {"start": 0.5, "end": 2.5, "text": "얼굴을 피해 자막을 배치합니다", "style": "normal"},
+    {"start": 2.5, "end": 4, "text": "바 크기는 그대로 유지합니다", "style": "normal"},
+    {"start": 5, "end": 7, "text": "핵심만 한 번 강조", "style": "green"}
+  ],
+  "cues": [{"start": 0, "end": 2, "kind": "title", "text": "예시 · 실제 영상의 전사가 아닙니다"}],
+  "style": {"reference_width": 1920, "reference_height": 1080, "bar": {"x": 40, "y": 916, "width": 1480, "height": 88, "border": 2}, "font": "NanumSquare Bold", "font_size_reference_px": 44, "requires_face_check": true}
+}
