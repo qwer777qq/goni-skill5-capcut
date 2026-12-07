@@ -4,6 +4,12 @@ param(
     [string]$Destination = ''
 )
 $ErrorActionPreference = 'Stop'
+function Get-SkillFileHash([string]$Path) {
+    $stream = [IO.File]::OpenRead($Path)
+    $hasher = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($hasher.ComputeHash($stream)) }
+    finally { $hasher.Dispose(); $stream.Dispose() }
+}
 try {
     $sourcePath = Join-Path $PSScriptRoot 'skills/skill5-capcut'
     if (-not (Test-Path -LiteralPath (Join-Path $sourcePath 'SKILL.md'))) { throw 'Incomplete package: skills/skill5-capcut/SKILL.md missing.' }
@@ -30,7 +36,7 @@ try {
         $copied = Join-Path $resolvedDest $relative
         New-Item -ItemType Directory -Path (Split-Path -Parent $copied) -Force | Out-Null
         Copy-Item -LiteralPath $item.FullName -Destination $copied -Force
-        if ((Get-FileHash -LiteralPath $item.FullName).Hash -ne (Get-FileHash -LiteralPath $copied).Hash) { throw "Copy verification failed: $relative" }
+        if ((Get-SkillFileHash $item.FullName) -ne (Get-SkillFileHash $copied)) { throw "Copy verification failed: $relative" }
     }
     Write-Host "Installed and verified: $resolvedDest"
     Write-Host 'Open a NEW Codex/Claude Code chat and request skill5-capcut.'
