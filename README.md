@@ -4,7 +4,7 @@
 
 ## 바로 시작
 
-1. [Releases](https://github.com/qwer777qq/goni-skill5-capcut/releases/latest)에서 `Skill5-CapCut-v1.0.0.zip`을 내려받아 **압축을 풉니다**.
+1. [Releases](https://github.com/qwer777qq/goni-skill5-capcut/releases/latest)에서 `Skill5-CapCut-v1.0.1.zip`을 내려받아 **압축을 풉니다**.
 2. 폴더의 **`install.cmd`를 더블클릭**합니다. 관리자 권한과 Python 없이 Codex용 스킬을 설치합니다. 기존 `skill5`는 수정하지 않습니다.
 3. 새 Codex 채팅에서 원본 영상을 지정하고 아래 요청을 붙여 넣습니다.
 
@@ -17,7 +17,7 @@ $skill5-capcut
 실제 적용/검수한 범위와 남은 수작업을 구분해서 알려줘.
 ```
 
-설치 없이 사용할 경우 별도 배포하는 **`스킬5_캡컷_사용안내.md`**를 AI에 첨부하고 원본 영상과 함께 요청하면 됩니다. MD를 캡컷 자체에 넣어 실행하는 방식은 아닙니다.
+설치 없이 사용할 경우 별도 배포하는 **`Skill5-CapCut-Guide.md`**를 AI에 첨부하고 원본 영상과 함께 요청하면 됩니다. MD를 캡컷 자체에 넣어 실행하는 방식은 아닙니다.
 
 ## 설치 위치와 선택 옵션
 

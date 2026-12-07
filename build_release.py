@@ -40,9 +40,9 @@ def guide():
 def build(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    document = out / '스킬5_캡컷_사용안내.md'
+    document = out / 'Skill5-CapCut-Guide.md'
     document.write_text(guide(), encoding='utf-8', newline='\n')
-    archive = out / 'Skill5-CapCut-v1.0.0.zip'
+    archive = out / 'Skill5-CapCut-v1.0.1.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:
         for path in sources():
             z.write(path, 'Skill5-CapCut/' + path.relative_to(ROOT).as_posix())
